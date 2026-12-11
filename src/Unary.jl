@@ -96,7 +96,7 @@ end
     grpc_async_request(client::gRPCServiceClient{TRequest,false,TResponse,false}, request::TRequest, channel::Channel{gRPCAsyncChannelResponse{TResponse}}, index::Int64; options...) where {TRequest<:Any,TResponse<:Any}
 
 Initiate an asynchronous gRPC request: send the request to the server and then immediately return. When the request is complete a background task will put the response in the provided channel.
-This has the advantage over the request / await patern in that you can handle responses immediately after they are recieved in any order.
+This has the advantage over the request / await patern in that you can handle responses immediately after they are received in any order.
 
 The connection may be configured further by providing a set of keyword arguments. 
 Available options are listed in the docstring of `gRPCServiceClient`. 
